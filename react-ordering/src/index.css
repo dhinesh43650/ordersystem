@@ -1,0 +1,230 @@
+/* ---------------- Body & container ---------------- */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: url(./assets/bg.jpg) no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container h1 {
+  text-align: center;
+  color: #060606;
+}
+
+/* ---------------- Main layout ---------------- */
+.main {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ---------------- Product List ---------------- */
+.product-list-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #060606;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.product-card {
+  background-color: #ffffff; /* bright card background */
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.product-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-title {
+  font-size: 16px;
+  margin: 8px 0 5px;
+  color: #222;
+}
+
+.product-price {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 8px;
+  background-color: #ff7f50; /* softer orange */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #e76b3c;
+}
+
+/* ---------------- Sidebar (Cart + Checkout) ---------------- */
+.sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart, .checkout {
+  background: #ffffff; /* bright background for cards */
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Cart items */
+.cart ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.remove-btn {
+  padding: 4px 8px;
+  background: #f05050; /* nicer red */
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: #d03c3c;
+}
+
+.cart-total {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+  color: #ff7f50;
+}
+
+/* Checkout inputs and button */
+.checkout-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff7f50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.checkout-btn:hover {
+  background: #e76b3c;
+}
+
+.checkout-message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ---------------- Orders ---------------- */
+.orders {
+  margin-top: 30px;
+}
+
+.order-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.order-card h3 {
+  margin-bottom: 8px;
+  color: #ff7f50;
+}
+
+.order-card p, .order-card li {
+  margin: 4px 0;
+}
+
+.order-card ul {
+  list-style: disc inside;
+  padding-left: 0;
+  margin-top: 5px;
+}
+
+/* ---------------- General Buttons ---------------- */
+button {
+  padding: 8px 12px;
+  background: #ff7f50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #e76b3c;
+}
+
+/* ---------------- Input fields ---------------- */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
